@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url('');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background: linear-gradient(to right, black, rgb(95, 94, 94));
+   
+}
+
+.wrapper {
+  width: 450px;
+  background-color: rgba(127, 255, 212, 0.9); /* aquamarine with opacity */
+  border-radius: 15px;
+  padding: 30px 40px;
+  border: 2px inset #aaa;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  background: linear-gradient(to right,rgb(104, 103, 103),white);
+  
+}
+
+.wrapper h1 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+/* Input field box */
+.input-box {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+  background-color: #f9f9f9;
+}
+
+.input-field {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 10px;
+  font-size: 16px;
+  background: transparent;
+}
+
+/* Remember and forgot password */
+.remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin: 10px 0 20px;
+}
+
+.remember-forgot a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+.remember-forgot a:hover {
+  text-decoration: underline;
+}
+
+/* Submit button */
+.btn {
+  width: 120px;
+  height: 40px;
+  background: #ffffff;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+  font-size: 16px;
+  color: #333;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+  
+
+
+
+
+.btn:hover {
+  background-color: #eee;
+}
+
+/* Register link */
+.register-here {
+  text-align: center;
+  font-size: 14px;
+  color: #444;
+  margin-top: 20px;
+}
+
+.register-here a {
+  color: #0f72eb;
+  text-decoration: none;
+}
+
+.register-here a:hover {
+  text-decoration: underline;
+}
+
+
+body.login-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(to right, black, rgb(95, 94, 94));
+}
+
+
+.top-right-avatar {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  z-index: 1000;
+}
+
+.top-right-avatar img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}

@@ -1,0 +1,311 @@
+/* Global Styling */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f5f5;
+  color: #333;
+}
+
+.dashboard-container,
+.profile-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar styles */
+.sidebar {
+  width: 240px;
+  background: linear-gradient(to right, #3576b8, #085863);
+  color: #fff;
+  padding: 20px;
+  box-sizing: border-box;
+  position: fixed;
+  height: 100vh;
+  transition: all 0.3s ease-in-out;
+}
+
+.sidebar img {
+  display: block;
+  margin: 0 auto 30px;
+  height: 60px;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  color: #fff;
+  text-decoration: none;
+  margin: 20px 0;
+  padding: 14px 20px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 500;
+  background-color: transparent; 
+  transition: all 0.3s ease-in-out;
+}
+
+
+
+.sidebar a i {
+  margin-right: 14px;
+  font-size: 20px;
+}
+
+/* Hover and active effects */
+.sidebar a:hover,
+.sidebar a.active {
+  background-color: #0ba1c0;
+  transform: translateX(5px);
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+
+/* Main Content */
+.main-content,
+.profile-box {
+  background: #f5f5f5;
+  margin-left: 240px;
+  padding: 30px;
+  flex-grow: 1;
+  box-sizing: border-box;
+}
+
+/* Header */
+.header {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #000;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.card p {
+  font-size: 22px;
+  font-weight: bold;
+  color: #0a4f93;
+}
+
+.card-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 16px;
+  background-color: #0dc7f1;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.card-btn:hover {
+  background-color: #0ba1c0;
+}
+
+/* Notice Board */
+.notice-board {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: -1px;
+  margin-bottom: 30px;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.notice-board h2 {
+  background-color: #085863;
+  color: #fff;
+  padding: 10px;
+  font-size: 18px;
+  margin: -16px -16px 16px -16px;
+  border-radius: 10px 10px 0 0;
+  position: sticky;
+  top: 0;
+}
+
+.notice {
+  margin: 12px 0;
+  padding: 10px;
+  border-left: 4px solid #007BFF;
+  background-color: #f9f9f9;
+  font-size: 15px;
+  color: #333;
+}
+
+.notice-date {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 5px;
+}
+
+/* Profile Box */
+.profile-box h3 {
+  font-size: 20px;
+  color: #000;
+  border-bottom: 2px solid #0dc7f1;
+  padding-bottom: 5px;
+  margin-top: 25px;
+}
+
+.profile-info {
+  margin: 12px 0;
+  font-size: 16px;
+  color: #000;
+}
+
+.profile-info strong {
+  display: inline-block;
+  width: 130px;
+  font-weight: bold;
+}
+
+.profile-info input {
+  padding: 6px 10px;
+  width: 250px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Buttons */
+.edit-button,
+.download-btn {
+  margin-top: 20px;
+  padding: 10px 18px;
+  background-color: #0dc7f1;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-button:hover,
+.download-btn:hover {
+  background-color: #0aa3c2;
+}
+
+/* Tables (used for complaints or fees) */
+.fee-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+  color: black;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.fee-table th,
+.fee-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+}
+
+.fee-table th {
+  background-color: #006d77;
+  color: white;
+}
+
+.fee-table tr:hover {
+  background-color: #f0f0f0;
+}
+
+/* Fee Status Badges */
+.status-badge {
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-weight: bold;
+  color: white;
+  display: inline-block;
+}
+
+.status-badge.paid {
+  background-color: green;
+}
+
+.status-badge.partial {
+  background-color: orange;
+}
+
+.status-badge.unpaid {
+  background-color: red;
+}
+
+/* Complaint Form Styling */
+.form-style {
+  background: #fff;
+  color: #000;
+  padding: 25px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin-top: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+
+  .main-content,
+  .profile-box {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
