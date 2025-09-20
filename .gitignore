@@ -1,0 +1,39 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Node / frontend
+node_modules/
+dist/
+build/
+
+# IDE / Editor configs
+.vscode/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database / data files
+*.sqlite
+*.db
+*.csv
+*.sql
+
+# Logs
+*.log
+
+# Uploaded PDFs, vector stores, large datasets
+data/vector_store/
+data/pdf/
+data/text_files/
